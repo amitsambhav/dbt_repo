@@ -1,0 +1,15 @@
+version: 2
+ 
+models:
+  - name: silver_patient
+    description: "Silver-layer patients table with PII masked and dates normalized"
+    columns:
+      - name: ID
+        description: "Unique patient identifier"
+        data_tests:
+          - unique
+          - not_null
+      - name: BIRTHDATE
+        description: "Patient birth date"
+        data_tests:
+          - not_null

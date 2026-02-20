@@ -1,0 +1,11 @@
+version: 2
+ 
+sources:
+  - name: bronze
+    database: PATIENT_DB
+    schema: BRONZE_SCHEMA
+    tables:
+      - name: PATIENTS
+        description: "Raw patient data ingested from Snowflake"
+      - name: SURVEY
+        description: "Raw survey data ingested from Snowflake"
